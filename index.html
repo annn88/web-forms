@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>User Registration Form</h1>
+
+  <form id="userForm">
+
+    <label>Full Name</label>
+    <input type="text" id="name" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Password</label>
+    <input type="password" id="password" minlength="6" required>
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone" pattern="[0-9]{10}" required>
+
+    <label>Date of Birth</label>
+    <input type="date" required>
+
+    <label>Gender</label>
+    <select required>
+      <option value="">Select</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <label>Favorite Color</label>
+    <input type="color">
+
+    <label>Experience Level</label>
+    <input type="range" min="0" max="10">
+
+    <label>
+      <input type="checkbox" required>
+      I agree to the terms and conditions
+    </label>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
